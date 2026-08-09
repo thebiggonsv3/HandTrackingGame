@@ -75,7 +75,9 @@ public class PlayerMovement
         // CHANGE: Handle all jump input BEFORE consuming the jump buffer.
 
         if (Input.IsActionJustPressed("jump"))
+        {
             _jumpBufferTimer = JumpBuffer;
+        }
 
         if (_gestureDuration > 0)
         {
@@ -111,7 +113,7 @@ public class PlayerMovement
             }
             else
             {
-                _player.AnimatedSprite.Stop();
+                _player.AnimatedSprite.Play("default");
             }
         }
 
