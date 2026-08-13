@@ -95,6 +95,13 @@ public class PlayerMovement
             _jumpBufferTimer = 0;
             _coyoteTimer = 0;
             _jumpCount++;
+
+            if (_player.AnimatedSprite.Animation != "attack" ||
+                !_player.AnimatedSprite.IsPlaying())
+            {
+                _player.AnimatedSprite.Play("jump");
+                _player.AnimatedSprite.FlipH = Direction < 0;
+            }
         }
 
         if (_gestureDuration > 0)
@@ -103,8 +110,8 @@ public class PlayerMovement
         if (Input.IsActionJustReleased("jump") && velocity.Y < 0)
             velocity.Y *= 0.5f;
 
-        if (_player.AnimatedSprite.Animation != "attack" ||
-            !_player.AnimatedSprite.IsPlaying())
+        if (_player.IsOnFloor() && (_player.AnimatedSprite.Animation != "attack" ||
+            !_player.AnimatedSprite.IsPlaying()))
         {
             if (Direction != 0)
             {

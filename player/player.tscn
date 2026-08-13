@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://do4o2l4him3rr" path="res://animations/16x32 Attack21.png" id="8_65viv"]
 [ext_resource type="Texture2D" uid="uid://dfiax34t41tf3" path="res://animations/idle/idle_1.png" id="9_32hag"]
 [ext_resource type="Texture2D" uid="uid://exesat4uqbuw" path="res://animations/idle/idle_2.png" id="10_tqiix"]
+[ext_resource type="Texture2D" uid="uid://bnvcpnqic4bo7" path="res://animations/jump/jump.png" id="11_tqiix"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0rwas"]
 radius = 20.0
@@ -62,6 +63,14 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("11_tqiix")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("2_boad6")
 }, {
 "duration": 1.0,
@@ -103,7 +112,7 @@ shape = SubResource("CapsuleShape2D_0rwas")
 position = Vector2(10.216799, -2.0205088)
 scale = Vector2(1.3608398, 1.2808203)
 sprite_frames = SubResource("SpriteFrames_oul6g")
-frame_progress = 0.6762006
+animation = &"jump"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=329798474]
 position_smoothing_enabled = true
