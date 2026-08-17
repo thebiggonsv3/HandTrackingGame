@@ -15,12 +15,10 @@ public class PlayerCombat
         _player = player;
     }
 
-    public void PhysicsProcess(double delta)
+    public void RequestGestureAttack()
     {
-        _attackCooldown -= (float)delta;
-
-        if (Input.IsActionJustPressed("attack") &&
-            _attackCooldown <= 0)
+        GD.PrintErr($"PlayerCombat.RequestGestureAttack: called, cooldown={_attackCooldown}");
+        if (_attackCooldown <= 0)
         {
             _player.AnimatedSprite.Play("attack");
 
@@ -34,6 +32,16 @@ public class PlayerCombat
             }
 
             _attackCooldown = AttackCooldown;
+        }
+    }
+
+    public void PhysicsProcess(double delta)
+    {
+        _attackCooldown -= (float)delta;
+
+        if (Input.IsActionJustPressed("attack"))
+        {
+            RequestGestureAttack();
         }
     }
 }

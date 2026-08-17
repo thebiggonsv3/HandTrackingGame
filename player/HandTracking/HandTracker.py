@@ -34,7 +34,7 @@ if not capture.isOpened():
     print('HandTracker: ERROR opening camera device 0', flush=True)
 detector = htm.HandDetector()
 
-VERBOSE = False
+VERBOSE = True
 
 # Simple TCP server to send gesture messages to clients (Godot connects on 127.0.0.1:5000)
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -109,7 +109,11 @@ while True:
     if len(lmList) != 0:
         try:
             action = detector.detect_fingers(img)
-        except Exception:
+            if VERBOSE and action:
+                print(f'HandTracker: detect_fingers returned {action}', flush=True)
+        except Exception as e:
+            if VERBOSE:
+                print(f'HandTracker: detect_fingers exception: {e}', flush=True)
             action = None
 
     if action:
@@ -128,11 +132,11 @@ while True:
             game_action = 'move_left_up'
         elif action == 'right_up':
             game_action = 'move_right_up'
+        elif action == 'fist':
+            game_action = 'attack'
         else:
             game_action = None
 
-        if game_action:
-            send_gesture(game_action)
 
     cTime = time.time()
     fps = 1 / (cTime - pTime) if (cTime - pTime) > 0 else 0

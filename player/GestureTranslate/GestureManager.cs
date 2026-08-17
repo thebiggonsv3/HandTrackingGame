@@ -241,6 +241,7 @@ public partial class GestureManager : Node
         if (string.IsNullOrEmpty(action))
             return;
 
+        GD.PrintErr($"GestureManager.HandleGesture: received '{action}'");
         lock (_gestureQueueLock)
         {
             _pendingGestures.Enqueue(action);
@@ -323,21 +324,13 @@ public partial class GestureManager : Node
                 break;
 
             case "attack":
-                if (_player.AnimatedSprite.Animation != "attack" || !_player.AnimatedSprite.IsPlaying())
-                {
-                    _player.AnimatedSprite.Play("attack");
-                    registered = true;
-                }
-                break;
-
-            default:
-                if (VerboseLogs)
-                    GD.Print($"GestureManager: unknown action '{action}'");
+                _player.Combat.RequestGestureAttack();
+                registered = true;
                 break;
         }
 
-        if (registered)
-            GD.PrintErr($"GestureManager: gesture registered '{action}'");
+        // if (registered)
+        //     GD.PrintErr($"GestureManager: gesture registered '{action}'");
     }
 
     // Triggers a pulse action for the specified duration.

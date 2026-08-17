@@ -19,55 +19,8 @@
 radius = 20.0
 height = 64.0
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_32hag"]
-load_path = "res://.godot/imported/16x32 Attack15.png-a29d4c707e7a8ecfa157c5508b27acc4.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tqiix"]
-load_path = "res://.godot/imported/16x32 Attack16.png-334a4071a6ad5aadd4e7f1f2274dd766.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_e7oew"]
-load_path = "res://.godot/imported/16x32 Attack17.png-d686e86714c9c7752142d00a4d107804.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_c35mf"]
-load_path = "res://.godot/imported/16x32 Attack18.png-d2e5af0306769a432065a6105c2c2a8a.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_65viv"]
-load_path = "res://.godot/imported/16x32 Attack19.png-73eb4af74586a6549c465cad13ac72b1.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_x7c3f"]
-load_path = "res://.godot/imported/16x32 Attack20.png-917b76209170c409f450f807bcbe15a1.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bjvpn"]
-load_path = "res://.godot/imported/16x32 Attack21.png-28823c6a3b367c067252d9d7f9e4efe7.ctex"
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_oul6g"]
 animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("CompressedTexture2D_32hag")
-}, {
-"duration": 1.0,
-"texture": SubResource("CompressedTexture2D_tqiix")
-}, {
-"duration": 1.0,
-"texture": SubResource("CompressedTexture2D_e7oew")
-}, {
-"duration": 1.0,
-"texture": SubResource("CompressedTexture2D_c35mf")
-}, {
-"duration": 1.0,
-"texture": SubResource("CompressedTexture2D_65viv")
-}, {
-"duration": 1.0,
-"texture": SubResource("CompressedTexture2D_x7c3f")
-}, {
-"duration": 1.0,
-"texture": SubResource("CompressedTexture2D_bjvpn")
-}],
-"loop": false,
-"name": &"attack",
-"speed": 5.0
-}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("9_knn7v")
@@ -93,9 +46,9 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("16_1s1yo")
 }],
-"loop": true,
-"name": &"attack_1",
-"speed": 5.0
+"loop": false,
+"name": &"attack",
+"speed": 10.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -144,11 +97,12 @@ position = Vector2(2, -2)
 shape = SubResource("CapsuleShape2D_0rwas")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1569159068]
-position = Vector2(14.2168045, -2.0205088)
+position = Vector2(24.216805, -2.0205088)
 scale = Vector2(1.3608398, 1.2808203)
 sprite_frames = SubResource("SpriteFrames_oul6g")
-animation = &"run"
-frame_progress = 0.9701308
+animation = &"attack"
+frame = 7
+frame_progress = 1.0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=329798474]
 position_smoothing_enabled = true

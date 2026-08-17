@@ -75,8 +75,8 @@ class HandDetector:
         is_pointer = (index_up and not middle_up and not ring_up and not pinky_up)
 
         if is_fist:
-            cv2.putText(frame, "Fist", (10, 40), cv2.FONT_HERSHEY_SIMPLEX, 1.2, (0,0,255), 2, cv2.LINE_AA)
-            return "attack"
+            cv2.putText(frame, "fist", (10, 40), cv2.FONT_HERSHEY_SIMPLEX, 1.2, (0,0,255), 2, cv2.LINE_AA)
+            return "fist"
 
         if is_pointer:
             mcp = np.array([lm[5].x, lm[5].y])
