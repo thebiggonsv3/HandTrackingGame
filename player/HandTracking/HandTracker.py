@@ -137,6 +137,9 @@ while True:
         else:
             game_action = None
 
+        if game_action:
+            send_gesture(game_action)
+
 
     cTime = time.time()
     fps = 1 / (cTime - pTime) if (cTime - pTime) > 0 else 0
