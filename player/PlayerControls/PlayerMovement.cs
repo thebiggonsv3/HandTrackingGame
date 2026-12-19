@@ -51,6 +51,8 @@ public class PlayerMovement
         float dt = (float)delta;
         Vector2 velocity = _player.Velocity;
 
+        // Handle gravity and coyote time based on whether the player is on the floor, 
+        // resetting coyote timer and jump count when on the floor
         if (_player.IsOnFloor())
         {
             _coyoteTimer = CoyoteTime;
@@ -65,7 +67,7 @@ public class PlayerMovement
         _jumpBufferTimer -= dt;
         _gestureDuration -= dt;
 
-        // CHANGE: Handle all jump input BEFORE consuming the jump buffer.
+        // Handle jump input from both keyboard and gestures
 
         if (Input.IsActionJustPressed("jump"))
         {
@@ -81,6 +83,7 @@ public class PlayerMovement
             Direction = Input.GetAxis("move_left", "move_right");
         }
 
+        // Handle jump input based on jump buffer and coyote time
         if (_jumpBufferTimer > 0 &&
             (_coyoteTimer > 0 || _jumpCount < MaxJumps))
         {
@@ -100,9 +103,7 @@ public class PlayerMovement
         if (_gestureDuration > 0)
             GD.PrintErr($"PlayerMovement: using gesture direction={Direction} duration={_gestureDuration}");
 
-        if (Input.IsActionJustReleased("jump") && velocity.Y < 0)
-            velocity.Y *= 0.5f;
-
+        // Handle animation based on player state and direction 
         if (_player.IsOnFloor() && (_player.AnimatedSprite.Animation != "attack" ||
             !_player.AnimatedSprite.IsPlaying()))
         {

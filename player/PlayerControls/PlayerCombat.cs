@@ -15,10 +15,6 @@ public class PlayerCombat
     private const float AttackRange = 150f;
     private const int AttackDamage = 25;
 
-    // COMMENTED OUT CODE TO BE DEPRECATED UNLESS OTHERWISE DETERMINED
-    // private const float AttackCooldown = 0.5f;
-
-    // private float _attackCooldown;
 
     public PlayerCombat(Player player)
     {
