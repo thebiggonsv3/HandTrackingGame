@@ -24,6 +24,7 @@ while True:
     if not ret:
         continue
 
+    frame = detector.findHands(frame)
     gesture = detector.detect_fingers(frame)
     if gesture is not None and gesture != last_gesture:
         last_gesture = gesture
