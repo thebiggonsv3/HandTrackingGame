@@ -24,6 +24,7 @@ public class PlayerMovement
         _player = player;
     }
 
+    // Tries to determine the direction of the player's gesture
     public void RequestGestureDirection(float direction)
     {
         if (_gestureDuration > 0f && direction != 0f && _gestureDirection != 0f &&
@@ -38,6 +39,7 @@ public class PlayerMovement
         _gestureDuration = GestureDirectionDuration;
     }
 
+    // Tries to determine if the player wants to jump based on a gesture
     public void RequestGestureJump()
     {
         GD.PrintErr("PlayerMovement: RequestGestureJump");
