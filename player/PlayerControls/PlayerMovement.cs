@@ -5,10 +5,7 @@ public class PlayerMovement
     private readonly Player _player;
 
     private const float Speed = 400f;
-    private const float DashSpeed = 700f;
-    private const float DashDuration = 0.2f;
-    private const float DashCooldown = 1f;
-    private const float JumpVelocity = -500f;
+    private const float JumpVelocity = -750f;
     private const float CoyoteTime = 0.1f;
     private const float JumpBuffer = 0.1f;
     private const float GestureDirectionDuration = 0.2f;
@@ -17,9 +14,6 @@ public class PlayerMovement
     private int _jumpCount;
     private float _coyoteTimer;
     private float _jumpBufferTimer;
-    private float _dashTimer;
-    private float _dashCooldownTimer;
-    private float _dashDirection = 1f;
     private float _gestureDirection;
     private float _gestureDuration;
 
@@ -54,9 +48,6 @@ public class PlayerMovement
     {
         float dt = (float)delta;
         Vector2 velocity = _player.Velocity;
-
-        _dashTimer -= dt;
-        _dashCooldownTimer -= dt;
 
         if (_player.IsOnFloor())
         {
@@ -125,19 +116,6 @@ public class PlayerMovement
         }
 
         if (Direction != 0)
-            _dashDirection = Direction;
-
-        if (Input.IsActionJustPressed("sprint") &&
-            _dashCooldownTimer <= 0 &&
-            _dashTimer <= 0)
-        {
-            _dashTimer = DashDuration;
-            _dashCooldownTimer = DashCooldown;
-        }
-
-        if (_dashTimer > 0)
-            velocity.X = _dashDirection * DashSpeed;
-        else if (Direction != 0)
             velocity.X = Direction * Speed;
         else
             velocity.X = Mathf.MoveToward(velocity.X, 0, Speed);
