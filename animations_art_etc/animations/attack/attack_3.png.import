@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfiax34t41tf3"
-path="res://.godot/imported/idle_1.png-89d38f4967cd81724e47323bf494b1e5.ctex"
+uid="uid://dq4m1u8c2wuy1"
+path="res://.godot/imported/attack_3.png-e1b5904156857e82dae8aaf081a61c68.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://animations/idle/idle_1.png"
-dest_files=["res://.godot/imported/idle_1.png-89d38f4967cd81724e47323bf494b1e5.ctex"]
+source_file="res://animations_art_etc/animations/attack/attack_3.png"
+dest_files=["res://.godot/imported/attack_3.png-e1b5904156857e82dae8aaf081a61c68.ctex"]
 
 [params]
 

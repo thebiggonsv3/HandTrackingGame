@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2ektf43jiv6c"
-path="res://.godot/imported/run_2.png-b8d39674d3fd1d11e7a03c009e511615.ctex"
+uid="uid://b7l2veh1jxq88"
+path="res://.godot/imported/attack_6.png-190147a812198dea95478044c11f7e67.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://animations/run/run_2.png"
-dest_files=["res://.godot/imported/run_2.png-b8d39674d3fd1d11e7a03c009e511615.ctex"]
+source_file="res://animations_art_etc/animations/attack/attack_6.png"
+dest_files=["res://.godot/imported/attack_6.png-190147a812198dea95478044c11f7e67.ctex"]
 
 [params]
 
