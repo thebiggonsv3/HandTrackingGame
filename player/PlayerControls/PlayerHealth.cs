@@ -19,7 +19,7 @@ public class PlayerHealth
         _spawnPosition = player.GlobalPosition;
     }
 
-    public void PhysicsProcess(double delta)
+    public void PhysicsProcess()
     {
         if (_player.GlobalPosition.Y > DeathY)
             Respawn();

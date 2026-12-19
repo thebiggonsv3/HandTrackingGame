@@ -11,10 +11,17 @@ public partial class Enemy1 : CharacterBody2D
     [Export]
     public float PatrolDistance = 150f;
 
+    [Export]
+    public int AttackDamage = 20;
+
+    [Export]
+    public float AttackCooldown = 1f;
+
     private int _currentHP;
 
     private Vector2 _startPosition;
     private int _direction = 1;
+    private float _attackCooldown;
 
     public override void _Ready()
     {
@@ -27,6 +34,9 @@ public partial class Enemy1 : CharacterBody2D
 
     public override void _PhysicsProcess(double delta)
     {
+        float dt = (float)delta;
+        _attackCooldown -= dt;
+
         // Move horizontally
         Velocity = new Vector2(_direction * Speed, Velocity.Y);
 
@@ -38,6 +48,25 @@ public partial class Enemy1 : CharacterBody2D
             _direction = 1;
 
         MoveAndSlide();
+
+        // May consider moving everything below to its own file, shared for all enemies
+        if (_attackCooldown <= 0f)
+        {
+            // GetSlideCollisionCount() returns the number of collisions detected during the last MoveAndSlide() call.
+            for (int i = 0; i < GetSlideCollisionCount(); i++)
+            {
+                // Get the collision object for the current index
+                KinematicCollision2D collision = GetSlideCollision(i);
+
+                // Check if the collision is with the player
+                if (collision.GetCollider() is Player player)
+                {
+                    player.Health.TakeDamage(AttackDamage);
+                    _attackCooldown = AttackCooldown;
+                    break;
+                }
+            }
+        }
     }
 
     // Damage mechanic
