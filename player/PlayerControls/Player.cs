@@ -27,7 +27,7 @@ public partial class Player : CharacterBody2D
 
     public override void _PhysicsProcess(double delta)
     {
-        Health.PhysicsProcess(delta);
+        Health.PhysicsProcess();
 
         // Don't continue if the player just respawned.
         if (GlobalPosition.Y > PlayerHealth.DeathY)
