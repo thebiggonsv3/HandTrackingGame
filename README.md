@@ -1,10 +1,10 @@
-NOTE: THIS GAME IS A WORK IN PROGRESS
+**NOTE: THIS GAME IS A WORK IN PROGRESS**
 
 This is intended to be a platformer game using one's hands as the control. 
 
 1. Must be run in Python 3.12.
 2. This project uses Mediapipe 0.10.35.
-3. This is a Godot game.
+3. This is a Godot game. Run it via the Godot editor (for now)
 
 Current Game Timeline:
 
@@ -18,4 +18,3 @@ Current Game Timeline:
 Notes:
 
 - Basic hand tracking currently allows player to move left, right, jump left, jump right, and jump up.
-- Jump up is bugged, will be fixed.
