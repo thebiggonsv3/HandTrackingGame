@@ -2,14 +2,6 @@ using Godot;
 
 public class PlayerCombat
 {
-    /* New Redesign: 
-    - Smash to attack (Like Mario)
-	    - Means deprecating current attack system (Fist will be changed to smash attack)
-	    - Smashing lets player fall faster (Maybe also have player jump higher?)
-	    - Only works while in air
-    - Under any other circumstances, if game does not register you smashing, you take damage
-	    - For ranged attacks, goal is to dodge (So smash and shit could be useful)
-    */
     private readonly Player _player;
 
     private const float AttackRange = 150f;
@@ -43,7 +35,6 @@ public class PlayerCombat
 
     public void PhysicsProcess(double delta)
     {
-        // _attackCooldown -= (float)delta;
 
         if (Input.IsActionJustPressed("attack"))
         {
