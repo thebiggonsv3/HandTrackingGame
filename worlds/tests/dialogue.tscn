@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3 uid="uid://bsjymhg6u1qgi"]
+
+[ext_resource type="Script" uid="uid://bxcj3fic6oedo" path="res://worlds/tests/DialogueBox.cs" id="1_dialogue"]
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_dthue"]
+
+[node name="Node2D" type="Node2D" unique_id=294801816]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=383724550]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=281998914]
+
+[node name="DialogueBox" type="Panel" parent="CanvasLayer" unique_id=1286375890]
+script = ExtResource("1_dialogue")
+offset_left = 256.0
+offset_top = 128.0
+offset_right = 832.0
+offset_bottom = 384.0
+
+[node name="DialogueText" type="RichTextLabel" parent="CanvasLayer/DialogueBox" unique_id=1327819112]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 32.0
+offset_right = 544.0
+offset_bottom = 224.0
+text = "this is a test of the public service announcement system. Do not be afraid, since you're retarded. "
+
+[node name="NPCIcon" type="TextureRect" parent="CanvasLayer/DialogueBox" unique_id=1744079222]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 40.0
+offset_right = 168.0
+offset_bottom = 192.0
+texture = SubResource("PlaceholderTexture2D_dthue")
+
+[node name="Button" type="Button" parent="CanvasLayer/DialogueBox" unique_id=1744079223]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 208.0
+offset_right = 552.0
+offset_bottom = 240.0
+text = "Close"

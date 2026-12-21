@@ -4,102 +4,51 @@
 [ext_resource type="PackedScene" uid="uid://phicum10035h" path="res://player/player.tscn" id="1_p5fey"]
 [ext_resource type="Script" uid="uid://ccusvrx7stva0" path="res://player/GestureTranslate/GestureManager.cs" id="2_v7agr"]
 [ext_resource type="PackedScene" uid="uid://b6jw768d6d7ap" path="res://chars/Enemy1.tscn" id="4_nxsic"]
+[ext_resource type="Texture2D" uid="uid://bbiiufbh4fm8i" path="res://animations_art_etc/Terrain/tile_0002.png" id="5_nxsic"]
+[ext_resource type="Texture2D" uid="uid://fjknuuni8ev8" path="res://animations_art_etc/Terrain/tile_0003.png" id="6_vun3h"]
+[ext_resource type="Texture2D" uid="uid://b2r1adfox8tfr" path="res://animations_art_etc/Terrain/tile_0001.png" id="7_0bs2h"]
+[ext_resource type="Texture2D" uid="uid://c1q1go35oorgs" path="res://animations_art_etc/Terrain/tile_0121.png" id="8_24n7h"]
+[ext_resource type="Texture2D" uid="uid://cl2n7vdsoc7f8" path="res://animations_art_etc/Terrain/tile_0122.png" id="8_urxsk"]
+[ext_resource type="Texture2D" uid="uid://hjwoca65n0x" path="res://animations_art_etc/Terrain/tile_0021.png" id="10_l5j6p"]
+[ext_resource type="Texture2D" uid="uid://dbqy0n3ce3jtw" path="res://animations_art_etc/Terrain/tile_0141.png" id="11_mqu7g"]
+[ext_resource type="Texture2D" uid="uid://p0okhjqr8rlp" path="res://animations_art_etc/Terrain/tile_0142.png" id="12_4314t"]
+[ext_resource type="Texture2D" uid="uid://17fativbppm3" path="res://animations_art_etc/Terrain/tile_0123.png" id="13_c5lkr"]
+[ext_resource type="Texture2D" uid="uid://5m3s4vc2m8ji" path="res://animations_art_etc/Terrain/tile_0105.png" id="14_4314t"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_c6gwx"]
-size = Vector2(1000, 69)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_2dftf"]
-size = Vector2(496, 417)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_bcbcq"]
-size = Vector2(995, 405)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_inc7l"]
-size = Vector2(995, 405)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c5lkr"]
+size = Vector2(110, 914.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2ku2d"]
-size = Vector2(124, 1000.5)
+size = Vector2(110, 789)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fm2no"]
+size = Vector2(1004, 789)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7muwu"]
+size = Vector2(564, 789)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_opsxs"]
+size = Vector2(1135, 350)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qtxyl"]
+size = Vector2(979, 638)
 
 [node name="World" type="Node2D" unique_id=1562723930]
 script = ExtResource("1_emrg1")
-
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=393723766]
-position = Vector2(4, 1)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1199836474]
-position = Vector2(0, 17.5)
-shape = SubResource("RectangleShape2D_c6gwx")
-
-[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=333160820]
-custom_minimum_size = Vector2(1000, 300)
-offset_left = -500.0
-offset_top = -19.0
-offset_right = 500.0
-offset_bottom = 53.0
-color = Color(0.7397751, 1, 0.6857758, 1)
-metadata/_edit_use_anchors_ = true
-
-[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=798688589]
-position = Vector2(0, -30)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1659432718]
-position = Vector2(748, 120.5)
-shape = SubResource("RectangleShape2D_2dftf")
-
-[node name="ColorRect" type="ColorRect" parent="StaticBody2D2" unique_id=69221864]
-custom_minimum_size = Vector2(500, 400)
-offset_left = 500.0
-offset_top = -91.0
-offset_right = 1000.0
-offset_bottom = 84.0
-color = Color(0.7397751, 1, 0.6857758, 1)
-metadata/_edit_use_anchors_ = true
-
-[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=191871679]
-position = Vector2(748, -30)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1531897204]
-position = Vector2(1000.5, 114.5)
-shape = SubResource("RectangleShape2D_bcbcq")
-
-[node name="ColorRect" type="ColorRect" parent="StaticBody2D3" unique_id=2138815128]
-custom_minimum_size = Vector2(1000, 400)
-offset_left = 500.0
-offset_top = -91.0
-offset_right = 1500.0
-offset_bottom = -19.0
-color = Color(0.7397751, 1, 0.6857758, 1)
-metadata/_edit_use_anchors_ = true
-
-[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=289731844]
-position = Vector2(1510, -60)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=776482507]
-position = Vector2(-404, 533)
-shape = SubResource("RectangleShape2D_inc7l")
-
-[node name="ColorRect" type="ColorRect" parent="StaticBody2D4" unique_id=619417030]
-custom_minimum_size = Vector2(2700, 400)
-offset_left = -2012.0
-offset_top = 331.0
-offset_right = 738.0
-offset_bottom = 731.0
-color = Color(0.7397751, 1, 0.6857758, 1)
-metadata/_edit_use_anchors_ = true
 
 [node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=1837221279]
 position = Vector2(8, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=1620633397]
-position = Vector2(-566, -453)
-shape = SubResource("RectangleShape2D_2ku2d")
+position = Vector2(-470, -419)
+shape = SubResource("RectangleShape2D_c5lkr")
 
 [node name="ColorRect" type="ColorRect" parent="StaticBody2D5" unique_id=1241364794]
 custom_minimum_size = Vector2(1000, 300)
-offset_left = -504.0
-offset_top = -953.0
-offset_right = 496.0
-offset_bottom = -653.0
+offset_left = -416.0
+offset_top = -968.0
+offset_right = 584.0
+offset_bottom = -668.0
 rotation = 1.5707964
 color = Color(0.7411765, 1, 0.6862745, 0)
 metadata/_edit_use_anchors_ = true
@@ -121,6 +70,34 @@ rotation = 1.5707964
 color = Color(0.7411765, 1, 0.6862745, 0)
 metadata/_edit_use_anchors_ = true
 
+[node name="StaticBody2D7" type="StaticBody2D" parent="." unique_id=328976662]
+position = Vector2(16, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D7" unique_id=494922011]
+position = Vector2(1745, 221.5)
+shape = SubResource("RectangleShape2D_fm2no")
+
+[node name="StaticBody2D8" type="StaticBody2D" parent="." unique_id=1005359292]
+position = Vector2(16, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D8" unique_id=1987277232]
+position = Vector2(735, 221.5)
+shape = SubResource("RectangleShape2D_7muwu")
+
+[node name="StaticBody2D9" type="StaticBody2D" parent="." unique_id=814412056]
+position = Vector2(16, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D9" unique_id=521019533]
+position = Vector2(1020.5, 441)
+shape = SubResource("RectangleShape2D_opsxs")
+
+[node name="StaticBody2D10" type="StaticBody2D" parent="." unique_id=396440257]
+position = Vector2(16, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D10" unique_id=232419978]
+position = Vector2(-29.5, 297)
+shape = SubResource("RectangleShape2D_qtxyl")
+
 [node name="GestureManager" type="Node" parent="." unique_id=1393456789]
 script = ExtResource("2_v7agr")
 
@@ -128,4 +105,1776 @@ script = ExtResource("2_v7agr")
 position = Vector2(-1, -120)
 
 [node name="Enemy1" parent="." unique_id=2042158073 instance=ExtResource("4_nxsic")]
-position = Vector2(1488, -121)
+position = Vector2(1495, -172)
+
+[node name="Control" type="Control" parent="." unique_id=1742595202]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Tile0018" type="Sprite2D" parent="Control" unique_id=1489490144]
+position = Vector2(-456, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("6_vun3h")
+flip_h = true
+
+[node name="Tile0002" type="Sprite2D" parent="Control" unique_id=2134963998]
+position = Vector2(-375, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0004" type="Sprite2D" parent="Control" unique_id=1322811969]
+position = Vector2(-294, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0003" type="Sprite2D" parent="Control" unique_id=1932846041]
+position = Vector2(-213, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0005" type="Sprite2D" parent="Control" unique_id=497773092]
+position = Vector2(-132, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0006" type="Sprite2D" parent="Control" unique_id=536686048]
+position = Vector2(-51, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0007" type="Sprite2D" parent="Control" unique_id=334817088]
+position = Vector2(30, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0008" type="Sprite2D" parent="Control" unique_id=1482850161]
+position = Vector2(111, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0009" type="Sprite2D" parent="Control" unique_id=520481824]
+position = Vector2(192, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0010" type="Sprite2D" parent="Control" unique_id=1814392207]
+position = Vector2(273, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0013" type="Sprite2D" parent="Control" unique_id=631296375]
+position = Vector2(669, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0014" type="Sprite2D" parent="Control" unique_id=1717482648]
+position = Vector2(669, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0015" type="Sprite2D" parent="Control" unique_id=758656507]
+position = Vector2(669, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0016" type="Sprite2D" parent="Control" unique_id=1738785754]
+position = Vector2(750.00006, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0017" type="Sprite2D" parent="Control" unique_id=134649330]
+position = Vector2(831.00006, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0019" type="Sprite2D" parent="Control" unique_id=301534538]
+position = Vector2(912.00006, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0011" type="Sprite2D" parent="Control" unique_id=1143324743]
+position = Vector2(354, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0020" type="Sprite2D" parent="Control" unique_id=419162356]
+position = Vector2(1380, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0022" type="Sprite2D" parent="Control" unique_id=1855946317]
+position = Vector2(1461, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0023" type="Sprite2D" parent="Control" unique_id=501942099]
+position = Vector2(1541.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0024" type="Sprite2D" parent="Control" unique_id=1764114372]
+position = Vector2(1622.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0025" type="Sprite2D" parent="Control" unique_id=604654197]
+position = Vector2(1703.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0026" type="Sprite2D" parent="Control" unique_id=1524108571]
+position = Vector2(1784.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0027" type="Sprite2D" parent="Control" unique_id=623917022]
+position = Vector2(1865.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0028" type="Sprite2D" parent="Control" unique_id=1606451884]
+position = Vector2(1946.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0029" type="Sprite2D" parent="Control" unique_id=1852522026]
+position = Vector2(2027.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+
+[node name="Tile0030" type="Sprite2D" parent="Control" unique_id=1529588551]
+position = Vector2(2108.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0034" type="Sprite2D" parent="Control" unique_id=576375999]
+position = Vector2(2157.5, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0012" type="Sprite2D" parent="Control" unique_id=43339465]
+position = Vector2(588, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("5_nxsic")
+flip_h = true
+
+[node name="Tile0001" type="Sprite2D" parent="Control" unique_id=1322304330]
+position = Vector2(435.00003, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("7_0bs2h")
+flip_h = true
+
+[node name="Tile0122" type="Sprite2D" parent="Control" unique_id=1477227721]
+position = Vector2(507.00003, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0123" type="Sprite2D" parent="Control" unique_id=222043381]
+position = Vector2(588, -59)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0124" type="Sprite2D" parent="Control" unique_id=697107816]
+position = Vector2(669, -59)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0125" type="Sprite2D" parent="Control" unique_id=1541556774]
+position = Vector2(750, -59)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0126" type="Sprite2D" parent="Control" unique_id=279281860]
+position = Vector2(831, -59)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0127" type="Sprite2D" parent="Control" unique_id=296296621]
+position = Vector2(912, -59.000004)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0128" type="Sprite2D" parent="Control" unique_id=717801552]
+position = Vector2(588, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0129" type="Sprite2D" parent="Control" unique_id=1829352359]
+position = Vector2(669, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0130" type="Sprite2D" parent="Control" unique_id=749593308]
+position = Vector2(750, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0131" type="Sprite2D" parent="Control" unique_id=1446184655]
+position = Vector2(831, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0132" type="Sprite2D" parent="Control" unique_id=642728064]
+position = Vector2(912, 22)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0381" type="Sprite2D" parent="Control" unique_id=2092580023]
+position = Vector2(1379.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0382" type="Sprite2D" parent="Control" unique_id=984698178]
+position = Vector2(1460.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0383" type="Sprite2D" parent="Control" unique_id=2044336063]
+position = Vector2(1541.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0384" type="Sprite2D" parent="Control" unique_id=989635836]
+position = Vector2(1622.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0385" type="Sprite2D" parent="Control" unique_id=343514154]
+position = Vector2(1703.5, -56.500004)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0386" type="Sprite2D" parent="Control" unique_id=2008012257]
+position = Vector2(1379.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0387" type="Sprite2D" parent="Control" unique_id=1324923598]
+position = Vector2(1460.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0388" type="Sprite2D" parent="Control" unique_id=1452332758]
+position = Vector2(1541.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0389" type="Sprite2D" parent="Control" unique_id=1928556343]
+position = Vector2(1622.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0390" type="Sprite2D" parent="Control" unique_id=217571293]
+position = Vector2(1703.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0391" type="Sprite2D" parent="Control" unique_id=1197010187]
+position = Vector2(1379.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0392" type="Sprite2D" parent="Control" unique_id=2049204624]
+position = Vector2(1460.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0393" type="Sprite2D" parent="Control" unique_id=1780798756]
+position = Vector2(1541.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0394" type="Sprite2D" parent="Control" unique_id=18540184]
+position = Vector2(1622.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0395" type="Sprite2D" parent="Control" unique_id=508574106]
+position = Vector2(1703.5, -56.500004)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0396" type="Sprite2D" parent="Control" unique_id=48528014]
+position = Vector2(1379.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0397" type="Sprite2D" parent="Control" unique_id=1792680541]
+position = Vector2(1460.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0398" type="Sprite2D" parent="Control" unique_id=149941353]
+position = Vector2(1541.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0399" type="Sprite2D" parent="Control" unique_id=853631788]
+position = Vector2(1622.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0400" type="Sprite2D" parent="Control" unique_id=975303750]
+position = Vector2(1703.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0401" type="Sprite2D" parent="Control" unique_id=1249114980]
+position = Vector2(1784.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0402" type="Sprite2D" parent="Control" unique_id=188293328]
+position = Vector2(1865.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0403" type="Sprite2D" parent="Control" unique_id=673857235]
+position = Vector2(1946.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0404" type="Sprite2D" parent="Control" unique_id=1771474373]
+position = Vector2(2027.5, -56.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0405" type="Sprite2D" parent="Control" unique_id=509617149]
+position = Vector2(2118, -56.500004)
+scale = Vector2(5.5555496, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0406" type="Sprite2D" parent="Control" unique_id=1445698671]
+position = Vector2(1784.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0407" type="Sprite2D" parent="Control" unique_id=1180492682]
+position = Vector2(1865.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0408" type="Sprite2D" parent="Control" unique_id=1007915342]
+position = Vector2(1946.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0409" type="Sprite2D" parent="Control" unique_id=18606241]
+position = Vector2(2027.5, 24.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0410" type="Sprite2D" parent="Control" unique_id=490244010]
+position = Vector2(2118.5, 24.5)
+scale = Vector2(5.611107, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0133" type="Sprite2D" parent="Control" unique_id=141076622]
+position = Vector2(102, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0134" type="Sprite2D" parent="Control" unique_id=669109840]
+position = Vector2(183, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0135" type="Sprite2D" parent="Control" unique_id=975590274]
+position = Vector2(264, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0136" type="Sprite2D" parent="Control" unique_id=769585631]
+position = Vector2(345, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0137" type="Sprite2D" parent="Control" unique_id=6152114]
+position = Vector2(426, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0138" type="Sprite2D" parent="Control" unique_id=1086264420]
+position = Vector2(102, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0139" type="Sprite2D" parent="Control" unique_id=836038126]
+position = Vector2(183, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0140" type="Sprite2D" parent="Control" unique_id=609610334]
+position = Vector2(264, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0141" type="Sprite2D" parent="Control" unique_id=1876776769]
+position = Vector2(345, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0142" type="Sprite2D" parent="Control" unique_id=2030691016]
+position = Vector2(426, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0143" type="Sprite2D" parent="Control" unique_id=508095284]
+position = Vector2(-303, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0153" type="Sprite2D" parent="Control" unique_id=434997667]
+position = Vector2(-384, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0154" type="Sprite2D" parent="Control" unique_id=187638715]
+position = Vector2(-384, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0144" type="Sprite2D" parent="Control" unique_id=219295554]
+position = Vector2(-222, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0145" type="Sprite2D" parent="Control" unique_id=13880570]
+position = Vector2(-141, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0146" type="Sprite2D" parent="Control" unique_id=1072290914]
+position = Vector2(-60, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0147" type="Sprite2D" parent="Control" unique_id=1888902305]
+position = Vector2(21, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0148" type="Sprite2D" parent="Control" unique_id=1351934984]
+position = Vector2(-303, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0149" type="Sprite2D" parent="Control" unique_id=926643360]
+position = Vector2(-222, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0150" type="Sprite2D" parent="Control" unique_id=1487978560]
+position = Vector2(-141, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0151" type="Sprite2D" parent="Control" unique_id=1247857647]
+position = Vector2(-60, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0152" type="Sprite2D" parent="Control" unique_id=680359558]
+position = Vector2(21, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0155" type="Sprite2D" parent="Control" unique_id=227225489]
+position = Vector2(102, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0156" type="Sprite2D" parent="Control" unique_id=480197076]
+position = Vector2(183, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0157" type="Sprite2D" parent="Control" unique_id=173228383]
+position = Vector2(264, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0158" type="Sprite2D" parent="Control" unique_id=1468230831]
+position = Vector2(345, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0159" type="Sprite2D" parent="Control" unique_id=1622225406]
+position = Vector2(426, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0160" type="Sprite2D" parent="Control" unique_id=1863770004]
+position = Vector2(102, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0161" type="Sprite2D" parent="Control" unique_id=189537550]
+position = Vector2(183, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0162" type="Sprite2D" parent="Control" unique_id=96165702]
+position = Vector2(264, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0163" type="Sprite2D" parent="Control" unique_id=1567682383]
+position = Vector2(345, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0164" type="Sprite2D" parent="Control" unique_id=1020595970]
+position = Vector2(426, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0165" type="Sprite2D" parent="Control" unique_id=1201232600]
+position = Vector2(-303, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0166" type="Sprite2D" parent="Control" unique_id=292717889]
+position = Vector2(-384, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0167" type="Sprite2D" parent="Control" unique_id=1968796250]
+position = Vector2(-384, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0168" type="Sprite2D" parent="Control" unique_id=1401906579]
+position = Vector2(-222, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0169" type="Sprite2D" parent="Control" unique_id=2091408112]
+position = Vector2(-141, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0170" type="Sprite2D" parent="Control" unique_id=1412049537]
+position = Vector2(-60, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0171" type="Sprite2D" parent="Control" unique_id=1671467120]
+position = Vector2(21, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0172" type="Sprite2D" parent="Control" unique_id=1565777254]
+position = Vector2(-303, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0173" type="Sprite2D" parent="Control" unique_id=741419741]
+position = Vector2(-222, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0174" type="Sprite2D" parent="Control" unique_id=1520120980]
+position = Vector2(-141, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0175" type="Sprite2D" parent="Control" unique_id=1092509855]
+position = Vector2(-60, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0176" type="Sprite2D" parent="Control" unique_id=1000511955]
+position = Vector2(21, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0177" type="Sprite2D" parent="Control" unique_id=1522259401]
+position = Vector2(102, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0178" type="Sprite2D" parent="Control" unique_id=215937955]
+position = Vector2(183, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0179" type="Sprite2D" parent="Control" unique_id=1658174931]
+position = Vector2(264, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0180" type="Sprite2D" parent="Control" unique_id=475106124]
+position = Vector2(345, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0181" type="Sprite2D" parent="Control" unique_id=2006724758]
+position = Vector2(426, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0182" type="Sprite2D" parent="Control" unique_id=1533495411]
+position = Vector2(102, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0183" type="Sprite2D" parent="Control" unique_id=1393070406]
+position = Vector2(183, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0184" type="Sprite2D" parent="Control" unique_id=47564027]
+position = Vector2(264, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0185" type="Sprite2D" parent="Control" unique_id=833926032]
+position = Vector2(345, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0186" type="Sprite2D" parent="Control" unique_id=636594768]
+position = Vector2(426, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0187" type="Sprite2D" parent="Control" unique_id=1346670970]
+position = Vector2(-303, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0188" type="Sprite2D" parent="Control" unique_id=1823366483]
+position = Vector2(-384, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0189" type="Sprite2D" parent="Control" unique_id=204016028]
+position = Vector2(-384, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0190" type="Sprite2D" parent="Control" unique_id=39391134]
+position = Vector2(-222, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0191" type="Sprite2D" parent="Control" unique_id=165317181]
+position = Vector2(-141, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0192" type="Sprite2D" parent="Control" unique_id=1891267686]
+position = Vector2(-60, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0193" type="Sprite2D" parent="Control" unique_id=293907974]
+position = Vector2(21, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0194" type="Sprite2D" parent="Control" unique_id=1084703335]
+position = Vector2(-303, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0195" type="Sprite2D" parent="Control" unique_id=1993571429]
+position = Vector2(-222, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0196" type="Sprite2D" parent="Control" unique_id=1529532949]
+position = Vector2(-141, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0197" type="Sprite2D" parent="Control" unique_id=1488349910]
+position = Vector2(-60, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0198" type="Sprite2D" parent="Control" unique_id=722849309]
+position = Vector2(21, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+flip_h = true
+
+[node name="Tile0121" type="Sprite2D" parent="Control" unique_id=731989550]
+position = Vector2(507, -50)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+
+[node name="Tile0021" type="Sprite2D" parent="Control" unique_id=70617474]
+position = Vector2(507, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("10_l5j6p")
+
+[node name="Tile0199" type="Sprite2D" parent="Control" unique_id=1161815792]
+position = Vector2(-456, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+
+[node name="Tile0200" type="Sprite2D" parent="Control" unique_id=2084508226]
+position = Vector2(-456, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+
+[node name="Tile0201" type="Sprite2D" parent="Control" unique_id=290481818]
+position = Vector2(-456, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+
+[node name="Tile0202" type="Sprite2D" parent="Control" unique_id=546206574]
+position = Vector2(-456, 337)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+
+[node name="Tile0203" type="Sprite2D" parent="Control" unique_id=1452648520]
+position = Vector2(-456, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+
+[node name="Tile0204" type="Sprite2D" parent="Control" unique_id=1946021204]
+position = Vector2(-456, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+
+[node name="Tile0241" type="Sprite2D" parent="Control" unique_id=1370455143]
+position = Vector2(2208, 94)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+flip_h = true
+
+[node name="Tile0247" type="Sprite2D" parent="Control" unique_id=612510322]
+position = Vector2(2208, 13)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+flip_h = true
+
+[node name="Tile0242" type="Sprite2D" parent="Control" unique_id=1690251137]
+position = Vector2(2208, 175)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+flip_h = true
+
+[node name="Tile0243" type="Sprite2D" parent="Control" unique_id=1783777764]
+position = Vector2(2208, 256)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+flip_h = true
+
+[node name="Tile0244" type="Sprite2D" parent="Control" unique_id=199847478]
+position = Vector2(2208, 337.00003)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+flip_h = true
+
+[node name="Tile0245" type="Sprite2D" parent="Control" unique_id=1515725754]
+position = Vector2(2208, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+flip_h = true
+
+[node name="Tile0246" type="Sprite2D" parent="Control" unique_id=205159088]
+position = Vector2(2208, 499.00003)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+flip_h = true
+
+[node name="Tile0205" type="Sprite2D" parent="Control" unique_id=537623695]
+position = Vector2(507, 103)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0206" type="Sprite2D" parent="Control" unique_id=30031419]
+position = Vector2(588.00006, 103)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0207" type="Sprite2D" parent="Control" unique_id=567256152]
+position = Vector2(669, 103)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0208" type="Sprite2D" parent="Control" unique_id=1346407099]
+position = Vector2(750, 103)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0209" type="Sprite2D" parent="Control" unique_id=2067523893]
+position = Vector2(831, 103)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0210" type="Sprite2D" parent="Control" unique_id=34782943]
+position = Vector2(912, 103)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0211" type="Sprite2D" parent="Control" unique_id=1991375549]
+position = Vector2(507, 184)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0212" type="Sprite2D" parent="Control" unique_id=231464590]
+position = Vector2(588, 184)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0213" type="Sprite2D" parent="Control" unique_id=765620492]
+position = Vector2(669, 184)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0214" type="Sprite2D" parent="Control" unique_id=1181278909]
+position = Vector2(750, 184)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0215" type="Sprite2D" parent="Control" unique_id=1979188273]
+position = Vector2(831, 184)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0216" type="Sprite2D" parent="Control" unique_id=75221172]
+position = Vector2(912, 184)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0217" type="Sprite2D" parent="Control" unique_id=1852003670]
+position = Vector2(507, 265)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0218" type="Sprite2D" parent="Control" unique_id=1538579683]
+position = Vector2(588, 265)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0219" type="Sprite2D" parent="Control" unique_id=1148428409]
+position = Vector2(669, 265)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0220" type="Sprite2D" parent="Control" unique_id=1381287360]
+position = Vector2(750, 265)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0221" type="Sprite2D" parent="Control" unique_id=2051372270]
+position = Vector2(831, 265)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0222" type="Sprite2D" parent="Control" unique_id=1987609370]
+position = Vector2(912, 265)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0223" type="Sprite2D" parent="Control" unique_id=1273871091]
+position = Vector2(507, 346)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0224" type="Sprite2D" parent="Control" unique_id=955719308]
+position = Vector2(588, 346)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0225" type="Sprite2D" parent="Control" unique_id=1140176571]
+position = Vector2(669, 346)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0226" type="Sprite2D" parent="Control" unique_id=1237471683]
+position = Vector2(750, 346)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0227" type="Sprite2D" parent="Control" unique_id=1920487423]
+position = Vector2(831, 346)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0228" type="Sprite2D" parent="Control" unique_id=45440501]
+position = Vector2(912, 346)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0229" type="Sprite2D" parent="Control" unique_id=843478833]
+position = Vector2(507, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0230" type="Sprite2D" parent="Control" unique_id=446255250]
+position = Vector2(588, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0231" type="Sprite2D" parent="Control" unique_id=616301240]
+position = Vector2(669, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0232" type="Sprite2D" parent="Control" unique_id=1989871291]
+position = Vector2(750, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0233" type="Sprite2D" parent="Control" unique_id=498934300]
+position = Vector2(831, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0234" type="Sprite2D" parent="Control" unique_id=1200268361]
+position = Vector2(912, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0235" type="Sprite2D" parent="Control" unique_id=1644081481]
+position = Vector2(507, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0236" type="Sprite2D" parent="Control" unique_id=1672447590]
+position = Vector2(588, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0237" type="Sprite2D" parent="Control" unique_id=1820626309]
+position = Vector2(669, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0238" type="Sprite2D" parent="Control" unique_id=1026368943]
+position = Vector2(750, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0239" type="Sprite2D" parent="Control" unique_id=1542715783]
+position = Vector2(831, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0249" type="Sprite2D" parent="Control" unique_id=877526722]
+position = Vector2(-456, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("11_mqu7g")
+
+[node name="Tile0250" type="Sprite2D" parent="Control" unique_id=1612727361]
+position = Vector2(-375, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0251" type="Sprite2D" parent="Control" unique_id=414334564]
+position = Vector2(-294, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0252" type="Sprite2D" parent="Control" unique_id=2054885916]
+position = Vector2(-213, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0253" type="Sprite2D" parent="Control" unique_id=1374503134]
+position = Vector2(-132, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0254" type="Sprite2D" parent="Control" unique_id=1912628753]
+position = Vector2(-51, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0255" type="Sprite2D" parent="Control" unique_id=1477807828]
+position = Vector2(30, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0256" type="Sprite2D" parent="Control" unique_id=1427710204]
+position = Vector2(111, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0257" type="Sprite2D" parent="Control" unique_id=816394557]
+position = Vector2(192, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0258" type="Sprite2D" parent="Control" unique_id=307133621]
+position = Vector2(273, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0259" type="Sprite2D" parent="Control" unique_id=374515577]
+position = Vector2(354, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0260" type="Sprite2D" parent="Control" unique_id=2048957652]
+position = Vector2(435, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0261" type="Sprite2D" parent="Control" unique_id=429361969]
+position = Vector2(516, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0262" type="Sprite2D" parent="Control" unique_id=841079477]
+position = Vector2(597, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0263" type="Sprite2D" parent="Control" unique_id=1371746324]
+position = Vector2(678, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0264" type="Sprite2D" parent="Control" unique_id=1780279983]
+position = Vector2(759, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0265" type="Sprite2D" parent="Control" unique_id=879634146]
+position = Vector2(840, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0266" type="Sprite2D" parent="Control" unique_id=720748736]
+position = Vector2(912, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0267" type="Sprite2D" parent="Control" unique_id=509503147]
+position = Vector2(993, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0268" type="Sprite2D" parent="Control" unique_id=1150471357]
+position = Vector2(1074, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0269" type="Sprite2D" parent="Control" unique_id=578519426]
+position = Vector2(1155, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0270" type="Sprite2D" parent="Control" unique_id=1427506542]
+position = Vector2(1236, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0271" type="Sprite2D" parent="Control" unique_id=1736452264]
+position = Vector2(1317, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0272" type="Sprite2D" parent="Control" unique_id=2081510221]
+position = Vector2(1398, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0273" type="Sprite2D" parent="Control" unique_id=16903892]
+position = Vector2(1479, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0274" type="Sprite2D" parent="Control" unique_id=431884719]
+position = Vector2(1560, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0275" type="Sprite2D" parent="Control" unique_id=890973545]
+position = Vector2(1641, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0276" type="Sprite2D" parent="Control" unique_id=1842482183]
+position = Vector2(1722, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0277" type="Sprite2D" parent="Control" unique_id=1019187025]
+position = Vector2(1803, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0278" type="Sprite2D" parent="Control" unique_id=1845004971]
+position = Vector2(1884, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0279" type="Sprite2D" parent="Control" unique_id=785500748]
+position = Vector2(1965, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0280" type="Sprite2D" parent="Control" unique_id=477965742]
+position = Vector2(2046, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0281" type="Sprite2D" parent="Control" unique_id=7328325]
+position = Vector2(2127, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+
+[node name="Tile0282" type="Sprite2D" parent="Control" unique_id=1237520424]
+position = Vector2(2208, 580)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("11_mqu7g")
+flip_h = true
+
+[node name="Tile0031" type="Sprite2D" parent="Control" unique_id=464656959]
+position = Vector2(993, -131)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("10_l5j6p")
+flip_h = true
+
+[node name="Tile0283" type="Sprite2D" parent="Control" unique_id=1099743480]
+position = Vector2(993.00006, -50)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+
+[node name="Tile0284" type="Sprite2D" parent="Control" unique_id=1665860791]
+position = Vector2(993, 31)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+
+[node name="Tile0285" type="Sprite2D" parent="Control" unique_id=1275030316]
+position = Vector2(993, 112)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+
+[node name="Tile0286" type="Sprite2D" parent="Control" unique_id=2089279785]
+position = Vector2(993, 193)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+
+[node name="Tile0287" type="Sprite2D" parent="Control" unique_id=1486486308]
+position = Vector2(993, 274)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+
+[node name="Tile0032" type="Sprite2D" parent="Control" unique_id=1880518428]
+position = Vector2(1299, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("10_l5j6p")
+
+[node name="Tile0288" type="Sprite2D" parent="Control" unique_id=1948145175]
+position = Vector2(1227, 311)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+flip_v = true
+
+[node name="Tile0289" type="Sprite2D" parent="Control" unique_id=1110223796]
+position = Vector2(1299, -47.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+flip_h = true
+
+[node name="Tile0290" type="Sprite2D" parent="Control" unique_id=904218200]
+position = Vector2(1299, 33.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+flip_h = true
+
+[node name="Tile0291" type="Sprite2D" parent="Control" unique_id=1235968338]
+position = Vector2(1299, 114.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+flip_h = true
+
+[node name="Tile0292" type="Sprite2D" parent="Control" unique_id=1919261736]
+position = Vector2(1299, 195)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+flip_h = true
+
+[node name="Tile0293" type="Sprite2D" parent="Control" unique_id=1225575959]
+position = Vector2(1299, 276)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("13_c5lkr")
+flip_h = true
+
+[node name="Tile0294" type="Sprite2D" parent="Control" unique_id=1632108887]
+position = Vector2(1065, 311)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+flip_v = true
+
+[node name="Tile0295" type="Sprite2D" parent="Control" unique_id=2003174871]
+position = Vector2(1146, 311)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("12_4314t")
+flip_v = true
+
+[node name="Tile0033" type="Sprite2D" parent="Control" unique_id=2128168290]
+position = Vector2(2208, -128)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("6_vun3h")
+
+[node name="Tile0240" type="Sprite2D" parent="Control" unique_id=490512025]
+position = Vector2(912, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0296" type="Sprite2D" parent="Control" unique_id=2027150277]
+position = Vector2(992.5, 346.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0297" type="Sprite2D" parent="Control" unique_id=171242073]
+position = Vector2(1073.5, 346.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0298" type="Sprite2D" parent="Control" unique_id=429244522]
+position = Vector2(1154.5, 346.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0299" type="Sprite2D" parent="Control" unique_id=1379596320]
+position = Vector2(1235.5, 346.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0300" type="Sprite2D" parent="Control" unique_id=300388086]
+position = Vector2(1316.5, 346.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0301" type="Sprite2D" parent="Control" unique_id=1781770065]
+position = Vector2(1397.5, 346.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0302" type="Sprite2D" parent="Control" unique_id=857353308]
+position = Vector2(992.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0303" type="Sprite2D" parent="Control" unique_id=49137148]
+position = Vector2(1073.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0304" type="Sprite2D" parent="Control" unique_id=694347346]
+position = Vector2(1154.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0305" type="Sprite2D" parent="Control" unique_id=425500960]
+position = Vector2(1235.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0306" type="Sprite2D" parent="Control" unique_id=795120620]
+position = Vector2(1316.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0307" type="Sprite2D" parent="Control" unique_id=188609531]
+position = Vector2(1397.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0308" type="Sprite2D" parent="Control" unique_id=2129860690]
+position = Vector2(992.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0309" type="Sprite2D" parent="Control" unique_id=1319747495]
+position = Vector2(1073.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0310" type="Sprite2D" parent="Control" unique_id=128319788]
+position = Vector2(1154.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0311" type="Sprite2D" parent="Control" unique_id=1901862754]
+position = Vector2(1235.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0312" type="Sprite2D" parent="Control" unique_id=195113561]
+position = Vector2(1316.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0313" type="Sprite2D" parent="Control" unique_id=476058327]
+position = Vector2(1397.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0314" type="Sprite2D" parent="Control" unique_id=1981213790]
+position = Vector2(1298.5, 320)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0315" type="Sprite2D" parent="Control" unique_id=1640477345]
+position = Vector2(1379.5, 320.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0316" type="Sprite2D" parent="Control" unique_id=2135091340]
+position = Vector2(1461.25, 320)
+scale = Vector2(4.5833282, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0317" type="Sprite2D" parent="Control" unique_id=1966880617]
+position = Vector2(1541.5, 320.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0318" type="Sprite2D" parent="Control" unique_id=1124290729]
+position = Vector2(1622.5, 320.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0319" type="Sprite2D" parent="Control" unique_id=946358041]
+position = Vector2(1703.5, 320.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0374" type="Sprite2D" parent="Control" unique_id=1529694195]
+position = Vector2(1794.25, 328.25)
+scale = Vector2(5.638878, 5.5277767)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0370" type="Sprite2D" parent="Control" unique_id=774365393]
+position = Vector2(1461.5, 401.25)
+scale = Vector2(4.611107, 4.583334)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0371" type="Sprite2D" parent="Control" unique_id=1689082659]
+position = Vector2(1542, 401.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0372" type="Sprite2D" parent="Control" unique_id=478846411]
+position = Vector2(1623, 401.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0373" type="Sprite2D" parent="Control" unique_id=2119117217]
+position = Vector2(1704, 401.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0320" type="Sprite2D" parent="Control" unique_id=234966174]
+position = Vector2(1298.5, 392.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0321" type="Sprite2D" parent="Control" unique_id=1222816130]
+position = Vector2(1379.5, 392.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0322" type="Sprite2D" parent="Control" unique_id=1368345109]
+position = Vector2(1478, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0323" type="Sprite2D" parent="Control" unique_id=1531187898]
+position = Vector2(1559, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0324" type="Sprite2D" parent="Control" unique_id=333659975]
+position = Vector2(1640, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0325" type="Sprite2D" parent="Control" unique_id=137953719]
+position = Vector2(1721, 418)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0369" type="Sprite2D" parent="Control" unique_id=247676616]
+position = Vector2(1802.75, 418)
+scale = Vector2(4.5833282, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0326" type="Sprite2D" parent="Control" unique_id=438480616]
+position = Vector2(1298.5, 473.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0327" type="Sprite2D" parent="Control" unique_id=1909097002]
+position = Vector2(1379.5, 473.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0328" type="Sprite2D" parent="Control" unique_id=1354156629]
+position = Vector2(1478, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0329" type="Sprite2D" parent="Control" unique_id=1272484531]
+position = Vector2(1559.0001, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0330" type="Sprite2D" parent="Control" unique_id=184759910]
+position = Vector2(1640, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0331" type="Sprite2D" parent="Control" unique_id=521984060]
+position = Vector2(1721.0001, 499)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0368" type="Sprite2D" parent="Control" unique_id=1843520263]
+position = Vector2(1802.75, 499)
+scale = Vector2(4.5833282, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0332" type="Sprite2D" parent="Control" unique_id=623459335]
+position = Vector2(1379.5, 86.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0333" type="Sprite2D" parent="Control" unique_id=1129015183]
+position = Vector2(1460.5, 86.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0334" type="Sprite2D" parent="Control" unique_id=1442716415]
+position = Vector2(1541.5, 86.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0335" type="Sprite2D" parent="Control" unique_id=1287476941]
+position = Vector2(1622.5, 86.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0336" type="Sprite2D" parent="Control" unique_id=530066748]
+position = Vector2(1379.5, 158.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0337" type="Sprite2D" parent="Control" unique_id=1586464944]
+position = Vector2(1460.5, 158.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0338" type="Sprite2D" parent="Control" unique_id=1997316083]
+position = Vector2(1541.5, 158.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0339" type="Sprite2D" parent="Control" unique_id=2048656768]
+position = Vector2(1622.5, 158.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0340" type="Sprite2D" parent="Control" unique_id=186031495]
+position = Vector2(1379.5, 239.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0341" type="Sprite2D" parent="Control" unique_id=1906133611]
+position = Vector2(1460.5, 239.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0342" type="Sprite2D" parent="Control" unique_id=1164216179]
+position = Vector2(1541.5, 239.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0343" type="Sprite2D" parent="Control" unique_id=2022979162]
+position = Vector2(1622.5, 239.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0344" type="Sprite2D" parent="Control" unique_id=998684003]
+position = Vector2(1703.5, 86.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0345" type="Sprite2D" parent="Control" unique_id=1463986210]
+position = Vector2(1784.5, 86.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0346" type="Sprite2D" parent="Control" unique_id=1381958858]
+position = Vector2(1865.5, 86.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0347" type="Sprite2D" parent="Control" unique_id=686030279]
+position = Vector2(1946.5, 86.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0348" type="Sprite2D" parent="Control" unique_id=19711847]
+position = Vector2(1703.5, 158.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0349" type="Sprite2D" parent="Control" unique_id=579229646]
+position = Vector2(1784.5, 158.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0350" type="Sprite2D" parent="Control" unique_id=2122249348]
+position = Vector2(1865.5, 158.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0351" type="Sprite2D" parent="Control" unique_id=1073236257]
+position = Vector2(1946.5, 158.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0352" type="Sprite2D" parent="Control" unique_id=360178390]
+position = Vector2(1703.5, 239.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0353" type="Sprite2D" parent="Control" unique_id=1185445711]
+position = Vector2(1784.5, 239.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0354" type="Sprite2D" parent="Control" unique_id=1847741157]
+position = Vector2(1865.5, 239.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0355" type="Sprite2D" parent="Control" unique_id=266917948]
+position = Vector2(1946.5, 239.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0375" type="Sprite2D" parent="Control" unique_id=1487780407]
+position = Vector2(2026.5, 83.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0376" type="Sprite2D" parent="Control" unique_id=847319630]
+position = Vector2(2118, 83.5)
+scale = Vector2(5.6666737, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0377" type="Sprite2D" parent="Control" unique_id=1853100858]
+position = Vector2(2026.5, 155.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0378" type="Sprite2D" parent="Control" unique_id=1069631738]
+position = Vector2(2118, 155.5)
+scale = Vector2(5.666664, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0379" type="Sprite2D" parent="Control" unique_id=1762837533]
+position = Vector2(2026.5, 236.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0380" type="Sprite2D" parent="Control" unique_id=59423854]
+position = Vector2(2117.5, 236.5)
+scale = Vector2(5.611107, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0356" type="Sprite2D" parent="Control" unique_id=878063078]
+position = Vector2(1884.5, 333)
+scale = Vector2(4.5, 6)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0357" type="Sprite2D" parent="Control" unique_id=1720114218]
+position = Vector2(1965.5, 332)
+scale = Vector2(4.5, 6.1111107)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0358" type="Sprite2D" parent="Control" unique_id=1508138904]
+position = Vector2(2046.5, 332)
+scale = Vector2(4.5, 6.1111107)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0359" type="Sprite2D" parent="Control" unique_id=1489655739]
+position = Vector2(2127.5, 332)
+scale = Vector2(4.5, 6.1111107)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0360" type="Sprite2D" parent="Control" unique_id=104737374]
+position = Vector2(1884.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0361" type="Sprite2D" parent="Control" unique_id=1926895824]
+position = Vector2(1965.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0362" type="Sprite2D" parent="Control" unique_id=979695471]
+position = Vector2(2046.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0363" type="Sprite2D" parent="Control" unique_id=1640081072]
+position = Vector2(2127.5, 418.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0364" type="Sprite2D" parent="Control" unique_id=497837574]
+position = Vector2(1884.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0365" type="Sprite2D" parent="Control" unique_id=1279815177]
+position = Vector2(1965.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0366" type="Sprite2D" parent="Control" unique_id=1418815151]
+position = Vector2(2046.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0367" type="Sprite2D" parent="Control" unique_id=1927550233]
+position = Vector2(2127.5, 499.5)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_urxsk")
+
+[node name="Tile0248" type="Sprite2D" parent="Control" unique_id=2012107832]
+position = Vector2(2208, -60)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("8_24n7h")
+flip_h = true
+
+[node name="Tile0105" type="Sprite2D" parent="." unique_id=330678191]
+position = Vector2(-447, -41.000004)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("14_4314t")
